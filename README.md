@@ -1,0 +1,13 @@
+# Saturday 5 December 2026 — The World in One Day
+
+[![competition](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/akbare12/news05-b18-repo/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/akbare12/news05-b18-repo/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
+A 1024x1024 illustrated front page for Saturday 5 December 2026: 31 dated
+stories, 13 pictured scenes, a numbered world map, KPI strip, status pills
+(CONFIRMED / REPORTED / CLAIM) and a two-line date check for 4 December finals.
+
+`gen.py` renders `entry.png` with Pillow at build time. `main.py` is
+standard-library only and copies `entry.png` into `MAKEFUN_OUTPUT_DIR`
+(default `out/entry.png`).
